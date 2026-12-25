@@ -1,0 +1,23 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.bootimage.brand=Redmi
+ro.product.bootimage.device=topaz
+ro.product.bootimage.manufacturer=Xiaomi
+ro.product.bootimage.model=topaz
+ro.product.bootimage.cert=topaz
+ro.product.bootimage.name=topaz_global
+ro.product.bootimage.marketname=topaz
+ro.bootimage.build.date=Thu Nov 26 03:59:40 UTC 2026
+ro.bootimage.build.date.utc=1795665580
+ro.bootimage.build.fingerprint=Redmi/topaz_global/topaz:13/TKQ1.221114.001/OS2.0.211.0.VMGMIXM:user/release-keys
+ro.bootimage.build.id=TKQ1.221114.001
+ro.bootimage.build.tags=release-keys
+ro.bootimage.build.type=user
+ro.bootimage.build.version.incremental=OS2.0.211.0.VMGMIXM
+ro.bootimage.build.version.release=13
+ro.bootimage.build.version.release_or_codename=13
+ro.bootimage.build.version.sdk=33
+# end of file
+
